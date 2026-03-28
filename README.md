@@ -1,4 +1,4 @@
-### Campus Course & Records Manager (CCRM)
+# Campus Course & Records Manager (CCRM)
 
 ## 1. Project Overview 📖
 The Campus Course & Records Manager (CCRM) is a console-based Java application designed for an educational institute to manage its core academic records. It provides functionalities for student management, course administration, enrollment, grading, and data persistence through file operations.
@@ -56,17 +56,17 @@ Export to Sheets
 ## 4. Java Architecture: JDK vs JRE vs JVM ⚙️
 The core components of the Java platform explained.
 
-# JVM (Java Virtual Machine): 
+### JVM (Java Virtual Machine): 
 An abstract machine that provides the runtime environment in which Java bytecode can be executed. It's the component that makes "Write Once, Run Anywhere" possible. Think of it as the engine that runs the Java code.
 
-# JRE (Java Runtime Environment): 
+### JRE (Java Runtime Environment): 
 The software package that contains everything needed to run a Java application. It includes the JVM, core libraries, and other supporting files. If you only want to run Java programs, the JRE is all you need. Think of it as the car—it has the engine (JVM) and all the necessary parts to drive.
 
-# JDK (Java Development Kit): 
+### JDK (Java Development Kit): 
 The full-featured software development kit for Java. It contains everything in the JRE, plus development tools like the compiler (javac), debugger (jdb), and archiver (jar). If you want to write and compile Java programs, you need the JDK. Think of it as the mechanic's garage—it has the car (JRE) plus all the tools to build and repair it.
 
 ## 5. Installation & Setup (Windows) 🛠️
-# 5.1. JDK Installation
+#### 5.1. JDK Installation
 Download the JDK installer for Windows from the official Oracle website or an alternative like Adoptium.
 
 Run the installer and follow the on-screen instructions.
@@ -77,7 +77,7 @@ Add the JDK's bin directory to the system's Path variable (e.g., %JAVA_HOME%\bin
 
 Verify the installation by opening a Command Prompt and running java -version.
 
-# 5.2. Eclipse IDE Setup
+### 5.2. Eclipse IDE Setup
 Download and run the Eclipse Installer.
 Choose "Eclipse IDE for Java Developers".
 Launch Eclipse and choose a workspace directory.
@@ -92,12 +92,12 @@ Of course. Here is the "Project Features to Code Mapping" section presented as a
 ## 6. Project Features to Code Mapping 🗺️
 This section maps the required technical concepts to their implementation in the source code.
 
-Code Organization
+###Code Organization
 Packages: The entire project is organized into a clear package structure as required. This includes 
 
 edu.ccrm.domain for data models, edu.ccrm.service for business logic, and edu.ccrm.cli for the user interface, demonstrating modular design.
 
-# Object-Oriented Programming (OOP)
+### Object-Oriented Programming (OOP)
 
 Inheritance: The Student.java and Instructor.java classes demonstrate inheritance by extending the abstract Person.java class.
 
@@ -107,19 +107,19 @@ Encapsulation: All domain classes (like Student and Course) use private fields w
 
 Polymorphism: This is demonstrated when a common Person reference can point to either a Student or Instructor object, and calling a method like getProfileDetails() invokes the correct version from the subclass.
 
-# Design Patterns
+### Design Patterns
 
 Singleton Pattern: The AppConfig.java class is implemented as a Singleton to ensure only one instance exists for managing application-wide settings.
 
 Builder Pattern: The Course.java class uses a static nested Builder for constructing complex course objects in a readable, step-by-step manner.
 
-# Exception Handling
+### Exception Handling
 
 Custom Exceptions: The project includes custom checked exceptions like MaxCreditLimitExceededException.java to handle specific business rule violations.
 
 Standard Handling: try-catch-finally blocks are used in the MainMenu.java class for robust input handling, and throws clauses are used in service methods to propagate checked exceptions.
 
-# Modern Java APIs
+### Modern Java APIs
 
 Lambdas & Streams API: The CourseService.java class heavily uses lambda expressions and the Stream API for searching and filtering course data efficiently.
 
@@ -127,7 +127,7 @@ NIO.2 (File I/O): All file operations in ImportExportService.java and BackupServ
 
 Date/Time API: The new java.time API is used for handling timestamps, such as the registrationDate in Student.java and for creating timestamped backup folders in BackupService.java.
 
-# Core Language Features
+### Core Language Features
 
 Enums with Fields: Grade.java and Semester.java are implemented as enums with private fields and constructors to represent a fixed set of constants with associated data.
 
