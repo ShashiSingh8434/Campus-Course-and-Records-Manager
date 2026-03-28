@@ -1,0 +1,6 @@
+# Compiled files
+**/bin/
+
+# Backups and Data
+**/backups/
+**/data/
