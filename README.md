@@ -1,6 +1,6 @@
 # Campus Course & Records Manager (CCRM)
 
-## 1. Project Overview 📖
+## 1. Project Overview 
 The Campus Course & Records Manager (CCRM) is a console-based Java application designed for an educational institute to manage its core academic records. It provides functionalities for student management, course administration, enrollment, grading, and data persistence through file operations.
 
 This project is built using Java SE and demonstrates a wide range of core Java principles, including Object-Oriented Programming (OOP), modern file I/O with NIO.2, the Streams and Date/Time APIs, and fundamental design patterns.
@@ -15,6 +15,7 @@ Clone the Repository:
 
 Bash
 git clone https://github.com/ShashiSingh8434/Campus-Course-and-Records-Manager
+cd CCRM_Project
 
 Compile and Run from Command Line:
 
@@ -31,34 +32,62 @@ Run the application:
 Bash
 java -p ../bin -m ccrm/edu.ccrm1.Main
 
-## 2. Installation & Setup (Windows) 🛠️
-#### 2.1. JDK Installation
+## 2. Evolution of Java (Key Milestones) timeline
+JDK 1.0 (1996): The initial release of Java. "Write Once, Run Anywhere."
+
+J2SE 5.0 (2004): A major release that introduced generics, annotations, enums, and the for-each loop, significantly improving type safety and code readability.
+
+Java SE 8 (2014): A revolutionary release that brought lambda expressions, the Stream API, and a new Date and Time API (java.time), marking Java's entry into functional-style programming.
+
+Java SE 11 (2018): The first Long-Term Support (LTS) release under the new six-month release cadence, introducing the new HTTP Client API and the ability to run single-file source code programs.
+
+Java SE 17 (2021): The next LTS release, bringing enhancements like sealed classes and pattern matching for instanceof, further refining the language.
+
+## 3. Java Editions: ME vs SE vs EE 
+A comparison of the three main Java editions.
+
+Feature	Java ME (Micro Edition)	Java SE (Standard Edition)	Java EE (Enterprise Edition)
+Target Platform	Resource-constrained devices (e.g., mobile phones, sensors)	Desktop applications, servers, and applets	Large-scale, distributed, and web-based enterprise applications
+Core API	Provides a small subset of the Java SE API.	The core Java programming platform (java.lang, java.util, etc.)	Extends Java SE with APIs for web services, servlets, and more.
+Typical Use	Mobile games, embedded systems.	Desktop GUI apps (Swing, JavaFX), console apps, server programs.	E-commerce websites, banking applications, web services (REST/SOAP).
+
+## 4. Java Architecture: JDK vs JRE vs JVM 
+The core components of the Java platform explained.
+
+### JVM (Java Virtual Machine): 
+An abstract machine that provides the runtime environment in which Java bytecode can be executed. It's the component that makes "Write Once, Run Anywhere" possible. Think of it as the engine that runs the Java code.
+
+### JRE (Java Runtime Environment): 
+The software package that contains everything needed to run a Java application. It includes the JVM, core libraries, and other supporting files. If you only want to run Java programs, the JRE is all you need. Think of it as the car—it has the engine (JVM) and all the necessary parts to drive.
+
+### JDK (Java Development Kit): 
+The full-featured software development kit for Java. It contains everything in the JRE, plus development tools like the compiler (javac), debugger (jdb), and archiver (jar). If you want to write and compile Java programs, you need the JDK. Think of it as the mechanic's garage—it has the car (JRE) plus all the tools to build and repair it.
+
+## 5. Installation & Setup (Windows) 
+
+#### 5.1. JDK Installation
+
 Download the JDK installer for Windows from the official Oracle website or an alternative like Adoptium.
 
 Run the installer and follow the on-screen instructions.
 
-Set the JAVA_HOME environment variable to point to your JDK installation directory (e.g., C:\Program Files\Java\jdk-17).
-
-Add the JDK's bin directory to the system's Path variable (e.g., %JAVA_HOME%\bin).
-
 Verify the installation by opening a Command Prompt and running java -version.
 
-### 2.2. Eclipse IDE Setup
+### 5.2. Eclipse IDE Setup
+
 Download and run the Eclipse Installer.
 Choose "Eclipse IDE for Java Developers".
 Launch Eclipse and choose a workspace directory.
-Create a new Java Project via File -> New -> Java Project.
-Name your project (e.g., CCRM_Project) and ensure the correct JRE is selected.
 Create packages by right-clicking the src folder and selecting New -> Package.
 Create classes within those packages.
 To run the application, right-click the Main.java file and select Run As -> Java Application.
 
-Of course. Here is the "Project Features to Code Mapping" section presented as a descriptive list with headings instead of a table.
+## 6. Project Features to Code Mapping 
 
-## 3. Project Features to Code Mapping 🗺️
 This section maps the required technical concepts to their implementation in the source code.
 
-###Code Organization
+### Code Organization
+
 Packages: The entire project is organized into a clear package structure as required. This includes 
 
 edu.ccrm.domain for data models, edu.ccrm.service for business logic, and edu.ccrm.cli for the user interface, demonstrating modular design.
